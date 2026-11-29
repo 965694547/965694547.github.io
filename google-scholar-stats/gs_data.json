@@ -5,7 +5,7 @@
   "citedby5y": 40970,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-11-29T00:03:09+00:00",
+  "updated": "2026-11-29T06:31:58+00:00",
   "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
@@ -334,7 +334,12 @@
       "title": "Qwen3.8-Omni: Towards Native Omni-Modal Agents",
       "num_citations": 17,
       "source": "openalex"
+    },
+    "Qwen3.5-Omni Technical Report": {
+      "title": "Qwen3.5-Omni Technical Report",
+      "num_citations": 437,
+      "source": "openalex"
     }
   },
-  "last_error": "profile fetch exceeded 600s budget at 2026-11-29T00:03:09+00:00"
+  "last_error": "profile fetch exceeded 600s budget at 2026-11-29T06:31:58+00:00"
 }
