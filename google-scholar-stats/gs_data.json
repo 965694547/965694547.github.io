@@ -5,7 +5,7 @@
   "citedby5y": 41605,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-01T06:00:34+00:00",
+  "updated": "2026-12-02T03:21:41+00:00",
   "crawl_status": "ok",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
@@ -337,7 +337,7 @@
     },
     "Qwen3.5-Omni Technical Report": {
       "title": "Qwen3.5-Omni Technical Report",
-      "num_citations": 439,
+      "num_citations": 442,
       "source": "openalex"
     }
   }
