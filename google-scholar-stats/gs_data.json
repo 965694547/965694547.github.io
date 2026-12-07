@@ -5,8 +5,8 @@
   "citedby5y": 42410,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-06T20:02:18+00:00",
-  "crawl_status": "ok",
+  "updated": "2026-12-07T02:00:58+00:00",
+  "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
       "title": "Qwen3 technical report",
@@ -340,5 +340,6 @@
       "num_citations": 468,
       "source": "openalex"
     }
-  }
+  },
+  "last_error": "direct#2: AttributeError: 'NoneType' object has no attribute 'get'; direct#3: AttributeError: 'NoneType' object has no attribute 'get'; free-proxy#1: TypeError: Client.__init__() got an unexpected keyword argument 'proxies'; free-proxy#2: TypeError: Client.__init__() got an unexpected keyword argument 'proxies' at 2026-12-07T02:00:58+00:00"
 }
