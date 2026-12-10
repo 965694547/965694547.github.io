@@ -5,8 +5,8 @@
   "citedby5y": 42563,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-09T23:12:33+00:00",
-  "crawl_status": "ok",
+  "updated": "2026-12-10T11:31:54+00:00",
+  "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
       "title": "Qwen3 technical report",
@@ -337,8 +337,9 @@
     },
     "Qwen3.5-Omni Technical Report": {
       "title": "Qwen3.5-Omni Technical Report",
-      "num_citations": 478,
+      "num_citations": 482,
       "source": "openalex"
     }
-  }
+  },
+  "last_error": "direct#2: MaxTriesExceededException: Cannot Fetch from Google Scholar.; direct#3: MaxTriesExceededException: Cannot Fetch from Google Scholar.; free-proxy#1: TypeError: Client.__init__() got an unexpected keyword argument 'proxies'; free-proxy#2: TypeError: Client.__init__() got an unexpected keyword argument 'proxies' at 2026-12-10T11:31:54+00:00"
 }
