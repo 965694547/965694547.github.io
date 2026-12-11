@@ -5,7 +5,7 @@
   "citedby5y": 42563,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-10T11:31:54+00:00",
+  "updated": "2026-12-11T04:49:38+00:00",
   "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
@@ -341,5 +341,5 @@
       "source": "openalex"
     }
   },
-  "last_error": "direct#2: MaxTriesExceededException: Cannot Fetch from Google Scholar.; direct#3: MaxTriesExceededException: Cannot Fetch from Google Scholar.; free-proxy#1: TypeError: Client.__init__() got an unexpected keyword argument 'proxies'; free-proxy#2: TypeError: Client.__init__() got an unexpected keyword argument 'proxies' at 2026-12-10T11:31:54+00:00"
+  "last_error": "profile fetch exceeded 600s budget at 2026-12-11T04:49:38+00:00"
 }
