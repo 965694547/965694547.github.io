@@ -1,0 +1,4 @@
+[profile] profile fetch exceeded 600s budget
+[openalex] Qwen3.8-Omni: Towards Native Omni-Modal Agents -> 26 citations
+[openalex] Qwen3.5-Omni Technical Report -> 514 citations
+profile fetch exceeded 600s budget at 2026-12-19T20:15:29+00:00
