@@ -1,67 +1,67 @@
 {
-  "citedby": 43931,
+  "citedby": 43827,
   "hindex": 33,
   "i10index": 44,
-  "citedby5y": 43913,
+  "citedby5y": 43810,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-19T11:49:54+00:00",
-  "crawl_status": "partial",
+  "updated": "2026-12-19T16:42:42+00:00",
+  "crawl_status": "ok",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
       "title": "Qwen3 technical report",
       "year": "2025",
-      "num_citations": 18502
+      "num_citations": 18679
     },
     "LHzzlAgAAAAJ:_FxGoFyzp5QC": {
       "title": "Qwen3-vl technical report",
       "year": "2025",
-      "num_citations": 14381
+      "num_citations": 13979
     },
     "LHzzlAgAAAAJ:r0BpntZqJG4C": {
       "title": "Qwen3-omni technical report",
       "year": "2025",
-      "num_citations": 2260
+      "num_citations": 2295
     },
     "LHzzlAgAAAAJ:4DMP91E08xMC": {
       "title": "Qwen3 technical report, 2025",
       "year": "2025",
-      "num_citations": 1752
+      "num_citations": 1766
     },
     "LHzzlAgAAAAJ:qjMakFHDy7sC": {
       "title": "Qwen2-audio technical report",
       "year": "2024",
-      "num_citations": 1308
+      "num_citations": 1316
     },
     "LHzzlAgAAAAJ:qUcmZB5y_30C": {
       "title": "Qwen3 technical report, 2025",
       "year": "2025",
-      "num_citations": 901
+      "num_citations": 904
     },
     "LHzzlAgAAAAJ:iH-uZ7U-co4C": {
       "title": "Qwen3. 5: Towards native multimodal agents, February 2026",
       "year": "2026",
-      "num_citations": 823
+      "num_citations": 842
     },
     "LHzzlAgAAAAJ:bEWYMUwI8FkC": {
       "title": "others. 2025. Qwen3-vl technical report",
       "year": "45",
-      "num_citations": 617
+      "num_citations": 619
     },
     "LHzzlAgAAAAJ:isC4tDSrTZIC": {
       "title": "Qwen3-asr technical report",
       "year": "2026",
-      "num_citations": 301
+      "num_citations": 310
     },
     "LHzzlAgAAAAJ:2osOgNQ5qMEC": {
       "title": "Prompttts: Controllable text-to-speech with text descriptions",
       "year": "2023",
-      "num_citations": 300
+      "num_citations": 301
     },
     "LHzzlAgAAAAJ:TFP_iSt0sucC": {
       "title": "Qwen3-tts technical report",
       "year": "2026",
-      "num_citations": 270
+      "num_citations": 280
     },
     "LHzzlAgAAAAJ:Wp0gIr-vW9MC": {
       "title": "others. 2024a",
@@ -71,12 +71,12 @@
     "LHzzlAgAAAAJ:dhFuZR0502QC": {
       "title": "Qwen3",
       "year": "2025",
-      "num_citations": 229
+      "num_citations": 238
     },
     "LHzzlAgAAAAJ:j3f4tGmQtD8C": {
       "title": "Qwen2. 5-vl",
       "year": "2025",
-      "num_citations": 188
+      "num_citations": 187
     },
     "LHzzlAgAAAAJ:hFOr9nPyWt4C": {
       "title": "Qwen3: Think deeper, act faster",
@@ -91,12 +91,12 @@
     "LHzzlAgAAAAJ:4JMBOYKVnBMC": {
       "title": "Qwen2. 5-vl, January 2025",
       "year": "2026",
-      "num_citations": 142
+      "num_citations": 143
     },
     "LHzzlAgAAAAJ:8k81kl-MbHgC": {
       "title": "Qwen2. 5-omni technical report, 2025",
       "year": "2025",
-      "num_citations": 127
+      "num_citations": 128
     },
     "LHzzlAgAAAAJ:9yKSN-GCB0IC": {
       "title": "Prompttts 2: Describing and generating voices with text prompt",
@@ -136,7 +136,7 @@
     "LHzzlAgAAAAJ:4TOpqqG69KYC": {
       "title": "Qwen3-omni technical report, 2025",
       "year": "2025",
-      "num_citations": 61
+      "num_citations": 63
     },
     "LHzzlAgAAAAJ:d1gkVwhDpl0C": {
       "title": "Audio generation with multiple conditional diffusion model",
@@ -146,20 +146,20 @@
     "LHzzlAgAAAAJ:ufrVoPGSRksC": {
       "title": "Qwen2-audio technical report, 2024",
       "year": null,
-      "num_citations": 48
+      "num_citations": 49
     },
     "LHzzlAgAAAAJ:Y0pCki6q_DkC": {
       "title": "Qwen2 technical report. CoRR, abs/2407.10671, 2024. doi: 10.48550",
       "year": "2024",
       "num_citations": 47
     },
-    "LHzzlAgAAAAJ:YOwf2qJgpHMC": {
-      "title": "Qwen3-vl: Sharper vision, deeper thought, broader action",
-      "year": "2025",
-      "num_citations": 43
-    },
     "LHzzlAgAAAAJ:Zph67rFs4hoC": {
       "title": "Qwen3-vl",
+      "year": "2025",
+      "num_citations": 44
+    },
+    "LHzzlAgAAAAJ:YOwf2qJgpHMC": {
+      "title": "Qwen3-vl: Sharper vision, deeper thought, broader action",
       "year": "2025",
       "num_citations": 43
     },
@@ -181,17 +181,17 @@
     "LHzzlAgAAAAJ:aqlVkmm33-oC": {
       "title": "Qwen2",
       "year": "2025",
+      "num_citations": 22
+    },
+    "LHzzlAgAAAAJ:GnPB-g6toBAC": {
+      "title": "Qwen3. 8-omni: Towards native omni-modal agents",
+      "year": "2026",
       "num_citations": 21
     },
     "LHzzlAgAAAAJ:Se3iqnhoufwC": {
       "title": "Qwen2 technical report. CoRR abs/2407.10671 (2024)",
       "year": "2024",
       "num_citations": 20
-    },
-    "LHzzlAgAAAAJ:GnPB-g6toBAC": {
-      "title": "Qwen3. 8-omni: Towards native omni-modal agents",
-      "year": "2026",
-      "num_citations": 19
     },
     "LHzzlAgAAAAJ:mVmsd5A6BfQC": {
       "title": "Qwen3, 2025",
@@ -241,7 +241,7 @@
     "LHzzlAgAAAAJ:hqOjcs7Dif8C": {
       "title": "Speech token prediction via compressed-to-fine language modeling for speech generation",
       "year": "2025",
-      "num_citations": 6
+      "num_citations": 7
     },
     "LHzzlAgAAAAJ:eQOLeE2rZwMC": {
       "title": "Qwen2 Technical Report, July 2024",
@@ -263,6 +263,11 @@
       "year": null,
       "num_citations": 5
     },
+    "LHzzlAgAAAAJ:BqipwSGYUEgC": {
+      "title": "OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents",
+      "year": "2026",
+      "num_citations": 3
+    },
     "LHzzlAgAAAAJ:NMxIlDl6LWMC": {
       "title": "DiaScriber: A speech LLM for joint diarization and transcription in multi-speaker scenarios",
       "year": "2026",
@@ -283,11 +288,6 @@
       "year": null,
       "num_citations": 3
     },
-    "LHzzlAgAAAAJ:BqipwSGYUEgC": {
-      "title": "OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents",
-      "year": "2026",
-      "num_citations": 2
-    },
     "LHzzlAgAAAAJ:JV2RwH3_ST0C": {
       "title": "Qwen-Audio-VAE Technical Report",
       "year": "2026",
@@ -303,15 +303,15 @@
       "year": "2025",
       "num_citations": 2
     },
+    "LHzzlAgAAAAJ:O3NaXMp0MMsC": {
+      "title": "Any Channel Count, One Token Stream: Incorporating Spatial Audio Understanding and Reasoning into Large Audio-Language Models",
+      "year": "2026",
+      "num_citations": 1
+    },
     "LHzzlAgAAAAJ:u-x6o8ySG0sC": {
       "title": "Furnishing Sound Event Detection with Language Model Abilities",
       "year": "2023",
       "num_citations": 1
-    },
-    "LHzzlAgAAAAJ:O3NaXMp0MMsC": {
-      "title": "Any Channel Count, One Token Stream: Incorporating Spatial Audio Understanding and Reasoning into Large Audio-Language Models",
-      "year": "2026",
-      "num_citations": 0
     },
     "LHzzlAgAAAAJ:IWHjjKOFINEC": {
       "title": "Qwen3: Think deeper, act faster, April 2025",
@@ -340,6 +340,5 @@
       "num_citations": 514,
       "source": "openalex"
     }
-  },
-  "last_error": "profile fetch exceeded 600s budget at 2026-12-19T11:49:54+00:00"
+  }
 }
