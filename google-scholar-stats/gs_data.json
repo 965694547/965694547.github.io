@@ -5,7 +5,7 @@
   "citedby5y": 43810,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-22T15:48:48+00:00",
+  "updated": "2026-12-22T21:17:44+00:00",
   "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
@@ -341,5 +341,5 @@
       "source": "openalex"
     }
   },
-  "last_error": "profile fetch exceeded 600s budget at 2026-12-22T15:48:48+00:00"
+  "last_error": "direct#2: AttributeError: 'NoneType' object has no attribute 'get'; direct#3: AttributeError: 'NoneType' object has no attribute 'get'; free-proxy#1: FreeProxyException: Unexpected proxy list layout, missing columns: code, https; free-proxy#2: FreeProxyException: Unexpected proxy list layout, missing columns: code, https at 2026-12-22T21:17:44+00:00"
 }
