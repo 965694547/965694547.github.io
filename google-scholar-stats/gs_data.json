@@ -5,8 +5,8 @@
   "citedby5y": 43810,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-23T08:39:51+00:00",
-  "crawl_status": "failed",
+  "updated": "2026-12-23T16:08:05+00:00",
+  "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
       "title": "Qwen3 technical report",
@@ -337,9 +337,9 @@
     },
     "Qwen3.5-Omni Technical Report": {
       "title": "Qwen3.5-Omni Technical Report",
-      "num_citations": 523,
+      "num_citations": 527,
       "source": "openalex"
     }
   },
-  "last_error": "profile fetch exceeded 600s budget at 2026-12-23T08:39:51+00:00"
+  "last_error": "profile fetch exceeded 600s budget at 2026-12-23T16:08:05+00:00"
 }
