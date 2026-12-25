@@ -5,8 +5,8 @@
   "citedby5y": 44548,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-25T08:48:24+00:00",
-  "crawl_status": "failed",
+  "updated": "2026-12-25T16:30:17+00:00",
+  "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
       "title": "Qwen3 technical report",
@@ -332,14 +332,14 @@
   "extra": {
     "Qwen3.8-Omni: Towards Native Omni-Modal Agents": {
       "title": "Qwen3.8-Omni: Towards Native Omni-Modal Agents",
-      "num_citations": 29,
+      "num_citations": 30,
       "source": "openalex"
     },
     "Qwen3.5-Omni Technical Report": {
       "title": "Qwen3.5-Omni Technical Report",
-      "num_citations": 533,
+      "num_citations": 539,
       "source": "openalex"
     }
   },
-  "last_error": "direct#2: MaxTriesExceededException: Cannot Fetch from Google Scholar.; direct#3: MaxTriesExceededException: Cannot Fetch from Google Scholar.; free-proxy#1: FreeProxyException: Unexpected proxy list layout, missing columns: code, https; free-proxy#2: FreeProxyException: Unexpected proxy list layout, missing columns: code, https at 2026-12-25T08:48:24+00:00"
+  "last_error": "profile fetch exceeded 600s budget at 2026-12-25T16:30:17+00:00"
 }
