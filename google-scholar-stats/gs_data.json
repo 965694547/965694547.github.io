@@ -5,7 +5,7 @@
   "citedby5y": 45980,
   "name": "Zhifang Guo",
   "affiliation": "Institute of Computing Technology Chinese Academy of Sciences",
-  "updated": "2026-12-31T17:54:59+00:00",
+  "updated": "2026-12-31T23:26:00+00:00",
   "crawl_status": "partial",
   "publications": {
     "LHzzlAgAAAAJ:YsMSGLbcyi4C": {
@@ -341,5 +341,5 @@
       "source": "openalex"
     }
   },
-  "last_error": "profile fetch exceeded 600s budget at 2026-12-31T17:54:59+00:00"
+  "last_error": "profile fetch exceeded 600s budget at 2026-12-31T23:26:00+00:00"
 }
