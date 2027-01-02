@@ -1,0 +1,22 @@
+run: 53318954711 attempt: 1
+Sat Jan  2 15:50:23 UTC 2027
+--- ls google_scholar_crawler
+total 36
+drwxr-xr-x 3 runner runner  4096 Jan  2 15:50 .
+drwxr-xr-x 7 runner runner  4096 Jan  2 15:40 ..
+-rw-r--r-- 1 runner runner   241 Jan  2 15:50 crawl_output.txt
+-rw-r--r-- 1 runner runner 13301 Jan  2 15:40 main.py
+-rw-r--r-- 1 runner runner    60 Jan  2 15:40 requirements.txt
+drwxr-xr-x 2 runner runner  4096 Jan  2 15:50 results
+--- ls google_scholar_crawler/results
+total 24
+drwxr-xr-x 2 runner runner  4096 Jan  2 15:50 .
+drwxr-xr-x 3 runner runner  4096 Jan  2 15:50 ..
+-rw-r--r-- 1 runner runner 10593 Jan  2 15:50 gs_data.json
+-rw-r--r-- 1 runner runner    91 Jan  2 15:50 gs_data_shieldsio.json
+--- pip freeze (top)
+alabaster==1.0.0
+anyio==4.17.0
+arrow==1.4.0
+attrs==26.2.0
+babel==2.19.0
